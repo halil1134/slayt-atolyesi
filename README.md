@@ -1,8 +1,6 @@
-# Slayt atölyesi
+# Slider
 
 PowerPoint dosyalarını tarayıcıda açıp düzenleyen, tek HTML dosyalık bir araç. Kurulum istemez.
-
-**Aç:** https://halil1134.github.io/slayt-atolyesi/
 
 ## Neler yapar
 
