@@ -1,0 +1,37 @@
+# Slayt atölyesi
+
+PowerPoint dosyalarını tarayıcıda açıp düzenleyen, tek HTML dosyalık bir araç. Kurulum istemez.
+
+**Aç:** https://halil1134.github.io/slayt-atolyesi/
+
+## Neler yapar
+
+- `.pptx`, PDF ve görsel açar, sonucu yine `.pptx` olarak indirir
+- Metin, resim, tablo, şekil, renk ve arka planı düzenler
+- İmza çizer, imza ve doldurulacak alan ekler
+- Sunumları birleştirir, slaytları sıralar, dosyayı sıkıştırır
+- PDF, PNG, JPG ve düz metne çevirir
+- Sekiz hazır formla gelir: toplantı tutanağı, teklif, izin talebi, proje onayı, etkinlik katılımı, geri bildirim, masraf, teslim tutanağı
+
+Kısayolların listesi için uygulamada `?` tuşuna bas.
+
+## Gizlilik
+
+Açtığın dosya bilgisayarından çıkmaz, sunucuya yüklenmez. Son çalışman bu tarayıcıda taslak olarak saklanır. Uygulama açılırken JSZip ve yazı tipi, PDF açarken pdf.js internetten yüklenir.
+
+## Bilinen sınırlar
+
+- Animasyonlar ve geçişler ekranda oynamaz
+- SmartArt ve gömülü nesneler düzenlenemez, dosyada olduğu gibi korunur
+- Eklenen imza bir görseldir, nitelikli elektronik imza yerine geçmez
+- İndirilen dosyalar LibreOffice ile denendi, Microsoft PowerPoint ile henüz denenmedi
+
+## Geliştirme
+
+| Dosya | İçinde ne var |
+| --- | --- |
+| `src/head.html` | Sayfa iskeleti ve stiller |
+| `src/engine.js` | `.pptx` okuma, çizme ve kaydetme |
+| `src/ui.js` | Arayüz ve araçlar |
+
+Değişiklikten sonra `./build.sh` çalıştır, `index.html` yeniden oluşur.
