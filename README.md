@@ -2,6 +2,8 @@
 
 PowerPoint dosyalarını tarayıcıda açıp düzenleyen, tek HTML dosyalık bir araç. Kurulum istemez.
 
+**Aç:** https://slider-pptx.vercel.app
+
 ## Neler yapar
 
 - `.pptx`, PDF ve görsel açar, sonucu yine `.pptx` olarak indirir
