@@ -8,7 +8,7 @@ PowerPoint dosyalarını tarayıcıda açıp düzenleyen, tek HTML dosyalık bir
 
 - `.pptx`, PDF ve görsel açar, sonucu yine `.pptx` olarak indirir
 - Metin, resim, tablo, şekil, renk ve arka planı düzenler
-- İmza çizer, imza ve doldurulacak alan ekler
+- İmzayı elle çizer ya da adını sekiz el yazısı stilinden biriyle yazar, imza ve doldurulacak alan ekler
 - Sunumları birleştirir, slaytları sıralar, dosyayı sıkıştırır
 - PDF, PNG, JPG ve düz metne çevirir
 - Sekiz hazır formla gelir: toplantı tutanağı, teklif, izin talebi, proje onayı, etkinlik katılımı, geri bildirim, masraf, teslim tutanağı
@@ -25,6 +25,10 @@ Açtığın dosya bilgisayarından çıkmaz, sunucuya yüklenmez. Son çalışma
 - SmartArt ve gömülü nesneler düzenlenemez, dosyada olduğu gibi korunur
 - Eklenen imza bir görseldir, nitelikli elektronik imza yerine geçmez
 - İndirilen dosyalar LibreOffice ile denendi, Microsoft PowerPoint ile henüz denenmedi
+
+## Fontlar
+
+İmza stillerinde Whisper, Allura, Square Peg, Sacramento, Great Vibes, Licorice, Marck Script ve Kaushan Script kullanılır. Hepsi SIL Open Font License ile dağıtılır, metinleri `licenses/` klasöründe.
 
 ## Geliştirme
 
