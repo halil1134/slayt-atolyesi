@@ -24,6 +24,7 @@ Açtığın dosya bilgisayarından çıkmaz, sunucuya yüklenmez. Son çalışma
 - Animasyonlar ve geçişler ekranda oynamaz
 - SmartArt ve gömülü nesneler düzenlenemez, dosyada olduğu gibi korunur
 - Eklenen imza bir görseldir, nitelikli elektronik imza yerine geçmez
+- PDF’teki yazılar düzenlenebilir gelir. Taranmış sayfalar resim olarak kalır, karmaşık çizimler arka planda durur
 - İndirilen dosyalar LibreOffice ile denendi, Microsoft PowerPoint ile henüz denenmedi
 
 ## Fontlar
@@ -36,6 +37,7 @@ Açtığın dosya bilgisayarından çıkmaz, sunucuya yüklenmez. Son çalışma
 | --- | --- |
 | `src/head.html` | Sayfa iskeleti ve stiller |
 | `src/engine.js` | `.pptx` okuma, çizme ve kaydetme |
+| `src/pdfin.js` | PDF sayfalarını düzenlenebilir metin, resim ve kutulara ayırma |
 | `src/ui.js` | Arayüz ve araçlar |
 
 Değişiklikten sonra `./build.sh` çalıştır, `index.html` yeniden oluşur.
